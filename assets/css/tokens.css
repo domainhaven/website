@@ -1,0 +1,57 @@
+/* DomainHaven Design-Tokens (Entwurf). Quelle der Werte: colors.json */
+:root {
+  --dh-tiefsee: #0B2A3C;
+  --dh-tiefsee-2: #12384D;
+  --dh-sand: #F6F4EF;
+  --dh-lagune: #0E7C86;
+  --dh-lagune-tief: #0B6E77;
+  --dh-lagune-hell: #4FB8C1;
+  --dh-leuchtfeuer: #E8A33D;
+  --dh-nebel: #5B6B75;
+  --dh-nebel-hell: #9FB0BA;
+
+  /* Rollen, hell */
+  --dh-bg: var(--dh-sand);
+  --dh-surface: #FFFFFF;
+  --dh-text: var(--dh-tiefsee);
+  --dh-text-muted: var(--dh-nebel);
+  --dh-link: var(--dh-lagune-tief);
+  --dh-accent: var(--dh-lagune);
+  --dh-button-bg: var(--dh-lagune-tief);
+  --dh-button-text: #FFFFFF;
+  --dh-border: rgba(11, 42, 60, 0.12);
+
+  /* Schrift: Inter und JetBrains Mono werden selbst gehostet, keine externen Font-Dienste */
+  --dh-font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --dh-font-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+
+  --dh-radius: 10px;
+}
+
+/* Rollen, dunkel (Systemeinstellung) */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --dh-bg: var(--dh-tiefsee);
+    --dh-surface: var(--dh-tiefsee-2);
+    --dh-text: var(--dh-sand);
+    --dh-text-muted: var(--dh-nebel-hell);
+    --dh-link: var(--dh-lagune-hell);
+    --dh-accent: var(--dh-leuchtfeuer);
+    --dh-button-bg: var(--dh-lagune-hell);
+    --dh-button-text: var(--dh-tiefsee);
+    --dh-border: rgba(246, 244, 239, 0.12);
+  }
+}
+
+/* Rollen, dunkel (manuell gewählt) */
+:root[data-theme="dark"] {
+  --dh-bg: var(--dh-tiefsee);
+  --dh-surface: var(--dh-tiefsee-2);
+  --dh-text: var(--dh-sand);
+  --dh-text-muted: var(--dh-nebel-hell);
+  --dh-link: var(--dh-lagune-hell);
+  --dh-accent: var(--dh-leuchtfeuer);
+  --dh-button-bg: var(--dh-lagune-hell);
+  --dh-button-text: var(--dh-tiefsee);
+  --dh-border: rgba(246, 244, 239, 0.12);
+}
